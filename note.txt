@@ -1,0 +1,5 @@
+se funziona, è stato necessario scaricare la libreria base64_encode di dojyorin e cambiare il namespace e il nome delle funzioni da base64 a base641 altrimenti l'esp e le sue librerie rompevano
+
+
+#include "arduino_base64.hpp"
+
